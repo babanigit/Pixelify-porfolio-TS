@@ -17,3 +17,77 @@ body {
   overflow-x: hidden;
   font-family: var(--font-pixelify-sans);
 }
+
+html,
+body {
+  min-height: 100%;
+}
+
+body,
+header,
+input,
+select,
+textarea {
+  transition:
+    background-color 180ms ease,
+    color 180ms ease,
+    border-color 180ms ease;
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+html[data-theme="dark"] body {
+  background-color: #111827;
+  color: #f3f4f6;
+}
+
+html[data-theme="dark"] .bg-white {
+  background-color: #1f2937;
+}
+
+html[data-theme="dark"] .bg-gray-50 {
+  background-color: #111827;
+}
+
+html[data-theme="dark"] .bg-gray-100,
+html[data-theme="dark"] .bg-gray-200 {
+  background-color: #374151;
+}
+
+html[data-theme="dark"] .hover\:bg-gray-100:hover {
+  background-color: #374151;
+}
+
+html[data-theme="dark"] .hover\:bg-gray-200:hover {
+  background-color: #4b5563;
+}
+
+html[data-theme="dark"] .text-black,
+html[data-theme="dark"] .text-gray-800,
+html[data-theme="dark"] .text-gray-700 {
+  color: #f3f4f6;
+}
+
+html[data-theme="dark"] .text-gray-600,
+html[data-theme="dark"] .text-gray-500 {
+  color: #d1d5db;
+}
+
+html[data-theme="dark"] .border-gray-200,
+html[data-theme="dark"] .border-gray-300 {
+  border-color: #4b5563;
+}
+
+html[data-theme="dark"] input,
+html[data-theme="dark"] select,
+html[data-theme="dark"] textarea {
+  background-color: #1f2937;
+  color: #f3f4f6;
+}
+
+html[data-theme="dark"] input::placeholder,
+html[data-theme="dark"] textarea::placeholder {
+  color: #9ca3af;
+}

@@ -30,7 +30,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try { const savedTheme = localStorage.getItem("portfolio-theme"); if (savedTheme === "dark" || savedTheme === "light") document.documentElement.dataset.theme = savedTheme; } catch {}`,
+          }}
+        />
+      </head>
       <body
         className={`${pixelify.variable} ${geistSans.variable} ${geistMono.variable} antialiased overflow-x-hidden`}
       >
